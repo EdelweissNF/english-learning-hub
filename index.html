@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>English Learning Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER & NAVIGASI ===== -->
+  <header id="app-header">
+    <h1>English Learning Hub</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#lessons">Lessons</a></li>
+        <li><a href="#flashcards">Flashcards</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== A. DASHBOARD ===== -->
+    <section id="dashboard" aria-labelledby="dashboard-title">
+      <h2 id="dashboard-title">Dashboard</h2>
+
+      <ul id="dashboard-stats">
+        <li>Total lessons: <strong id="stat-total">0</strong></li>
+        <li>Completed: <strong id="stat-completed">0</strong></li>
+      </ul>
+
+      <label for="overall-progress">Progress belajar</label>
+      <progress id="overall-progress" value="0" max="100">0%</progress>
+
+      <button type="button" id="btn-continue">Continue Learning</button>
+
+      <h3>Available Lessons</h3>
+      <ul id="dashboard-lesson-list">
+        <!-- Diisi oleh JavaScript (Phase 3) -->
+      </ul>
+    </section>
+
+    <!-- ===== B. LESSONS ===== -->
+    <section id="lessons" aria-labelledby="lessons-title">
+      <h2 id="lessons-title">Lessons</h2>
+
+      <div id="lesson-list">
+        <!-- Card lesson dirender di sini oleh JavaScript (Phase 3) -->
+      </div>
+
+      <p id="lessons-empty">No lessons available yet. Coming soon!</p>
+    </section>
+
+    <!-- ===== C. LESSON DETAIL ===== -->
+    <section id="lesson-detail" aria-labelledby="detail-title">
+      <button type="button" id="btn-back-to-lessons">&larr; Back to Lessons</button>
+
+      <header>
+        <h2 id="detail-title">Lesson Title</h2>
+        <p id="detail-description">Deskripsi singkat lesson.</p>
+        <p>Status: <span id="detail-status">Not Started</span></p>
+      </header>
+
+      <div id="sentence-list">
+        <!-- Kalimat dirender di sini oleh JavaScript (Phase 3) -->
+      </div>
+
+      <section id="lesson-notes" aria-labelledby="notes-title">
+        <h3 id="notes-title">Learning Notes</h3>
+        <p id="notes-content">Catatan pembelajaran lesson.</p>
+      </section>
+
+      <div id="detail-actions">
+        <button type="button" id="btn-start-flashcards">Practice with Flashcards</button>
+        <button type="button" id="btn-mark-completed">Mark as Completed</button>
+      </div>
+    </section>
+
+    <!-- ===== D. FLASHCARDS ===== -->
+    <section id="flashcards" aria-labelledby="flashcards-title">
+      <h2 id="flashcards-title">Flashcards</h2>
+
+      <!-- Klik kartu untuk membalik -->
+      <button type="button" id="flashcard" aria-label="Flip card">
+        <span id="flashcard-front">English word or phrase</span>
+        <span id="flashcard-back">Terjemahan Indonesia</span>
+        <small id="flashcard-example">Contoh penggunaan</small>
+      </button>
+
+      <nav id="flashcard-nav" aria-label="Flashcard navigation">
+        <button type="button" id="btn-prev-card">Previous</button>
+        <span id="card-counter">0 / 0</span>
+        <button type="button" id="btn-next-card">Next</button>
+      </nav>
+
+      <p id="flashcards-empty">No flashcards available yet.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>English Learning Hub &mdash; personal learning project</p>
+  </footer>
+
+  <!-- ===== TEMPLATES (dipakai JavaScript di Phase 3, tidak tampil di halaman) ===== -->
+
+  <template id="tpl-lesson-card">
+    <article class="lesson-card">
+      <h3 class="lesson-title"></h3>
+      <p class="lesson-description"></p>
+      <p><span class="lesson-sentence-count"></span> sentences</p>
+      <p class="lesson-status"></p>
+      <button type="button" class="btn-open-lesson">Open Lesson</button>
+    </article>
+  </template>
+
+  <template id="tpl-sentence">
+    <article class="sentence">
+      <p class="sentence-english"></p>
+      <p class="sentence-indonesian"></p>
+      <h4>Vocabulary &amp; Expressions</h4>
+      <ul class="sentence-vocabulary"></ul>
+      <h4>Grammar</h4>
+      <p class="sentence-grammar"></p>
+    </article>
+  </template>
+
+  <!-- Phase 3: <script src="data/lessons.js"></script> -->
+  <!-- Phase 3: <script src="script.js"></script> -->
+</body>
+</html>
